@@ -1,71 +1,53 @@
-# USB Formatter | C1 Studios
+# AutoSave Mindstorms
 
-Ferramenta para Windows que formata pendrives USB em **FAT32, com uma única partição ocupando todo o disco**, preservando o esquema original (MBR/GPT) e atribuindo uma letra automaticamente.
+## English
 
-## Funcionalidades
+AutoSave Mindstorms automatically saves LEGO MINDSTORMS projects in the background, helping prevent progress loss caused by crashes or forgotten manual saves.
 
-- Compatibilidade com impressoras 3D, TVs, autorrádios e dispositivos legados.
-- Suporte a discos MBR e GPT.
-- Remoção de partições ocultas, corrompidas ou múltiplas.
-- Criação de uma única partição com espaço máximo disponível.
-- Formatação FAT32 com clusters de 4 KB.
-- Identificação automática de pendrives USB.
+### Features
 
-## Processo de formatação
+- Automatic project saving
+- Runs in the background
+- Lightweight and easy to use
+- Helps prevent data loss
 
-1. **Limpeza:** remove partições e dados existentes, com fallback para `diskpart clean`.
-2. **Inicialização:** preserva o esquema original MBR ou GPT.
-3. **Particionamento:** cria uma única partição utilizando todo o espaço disponível.
-4. **Formatação:** aplica FAT32 com o rótulo `CREALITY`.
-5. **Validação:** atribui uma letra de unidade e verifica a estrutura final.
+### Installation
 
-## Segurança
+1. Download the latest release.
+2. Run the executable.
 
-- Opera exclusivamente em discos USB.
-- Bloqueia discos do sistema e de inicialização.
-- Impede operações em discos offline ou somente leitura.
-- Verifica o número de série do dispositivo.
-- Valida o resultado antes de confirmar o sucesso.
-- Exige privilégios de Administrador.
+### Configuration
 
-## Requisitos
+1. Open **Settings**.
+2. Set the automatic save interval.
+3. Customize the notification text (optional).
+4. Enable or disable notifications.
+5. Choose whether the program starts automatically with Windows.
+6. Changes are saved automatically.
 
-- Windows 10 ou 11.
-- PowerShell 5.1 ou superior.
-- Permissões de Administrador.
-- Pendrive USB conectado.
+---
 
-## Como utilizar
+## Português
 
-1. Baixe `USB-Formatter.ps1` e `USB-Formatter.bat`.
-2. Execute o arquivo `.bat` e autorize o UAC.
-3. Clique em **Atualizar lista**.
-4. Selecione o pendrive.
-5. Clique em **FORMATAR PENDRIVE SELECIONADO**.
-6. Confirme a operação e aguarde a conclusão.
+AutoSave Mindstorms salva automaticamente projetos do LEGO MINDSTORMS em segundo plano, ajudando a evitar a perda de progresso causada por travamentos ou pelo esquecimento de salvar manualmente.
 
-## Estrutura
+### Recursos
 
-```text
-USB-Formatter-Final/
-├── USB-Formatter.bat
-├── USB-Formatter.ps1
-└── README.md
-```
+- Salvamento automático de projetos
+- Execução em segundo plano
+- Leve e fácil de usar
+- Ajuda a evitar perda de dados
 
-## Observações
+### Instalação
 
-- A formatação apaga permanentemente todos os dados do dispositivo.
-- O rótulo padrão é `CREALITY`.
-- O limite nativo do Windows para formatação FAT32 é de 32 GB.
-- Discos maiores podem exigir ferramentas externas.
+1. Baixe a versão mais recente.
+2. Execute o arquivo.
 
-## Tecnologias
+### Configuração
 
-PowerShell, Windows Forms e ferramentas nativas de gerenciamento de discos, incluindo `Get-Disk`, `Clear-Disk`, `New-Partition` e `Format-Volume`.
-
-## Licença
-
-MIT License. Uso, modificação e distribuição permitidos.
-
-**C1Studios** | Ferramenta desenvolvida para formatação de mídias USB utilizadas em impressoras 3D e dispositivos embarcados.
+1. Abra **Configurações**.
+2. Defina o intervalo entre os salvamentos automáticos.
+3. Personalize o texto da notificação (opcional).
+4. Ative ou desative as notificações.
+5. Escolha se o programa deve iniciar automaticamente com o Windows.
+6. As alterações são salvas automaticamente.
